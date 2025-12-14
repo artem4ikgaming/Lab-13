@@ -1,0 +1,19 @@
+{
+    "name": "artem4ikgaming/lab-composer",
+    "description": "Lab3",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "LabComposer\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "artem4ikgaming",
+            "email": "artem4ikgaming@gmail.com"
+        }
+    ],
+    "require": {
+        "nesbot/carbon": "^3.11"
+    }
+}
